@@ -1,6 +1,6 @@
-# Stanford CS336 作业
+# 语言模型训练与对齐
 
-CS336 *Language Modeling from Scratch* 的两份作业实现与实验记录。[课程主页](https://cs336.stanford.edu/) · [Assignment 1 题目](https://github.com/stanford-cs336/assignment1-basics) · [Assignment 5 题目](https://github.com/stanford-cs336/assignment5-alignment) · [Assignment 1 上游许可证（MIT）](licenses/Stanford-A1.txt)
+用 PyTorch 实现分词器和 Transformer 语言模型，并在预训练模型上进行 GRPO、SFT 和 DPO 实验。代码与实验基于 Stanford CS336 的 Assignment 1（Basics）和 Assignment 5（Alignment）。
 
 ## Assignment 1 · Basics
 
@@ -29,3 +29,7 @@ uv run --locked --python 3.13 demo.py
 ![GRPO 训练期间的 GSM8K 奖励曲线，含四个种子及其均值](results/grpo/standard_on_policy_val_reward.svg)
 
 选做部分在 Llama 3.1 8B 上进行指令微调（SFT）和直接偏好优化（DPO），比较基础模型与两个训练阶段在 MMLU、GSM8K、SimpleSafetyTests 和 AlpacaEval 上的表现。[SFT 训练](cs336_alignment/train_sft.py) · [DPO 训练](cs336_alignment/train_dpo.py) · [评测结果](results/README.md#指令与偏好对齐)
+
+---
+
+[CS336 课程主页](https://cs336.stanford.edu/) · [Assignment 1 题目](https://github.com/stanford-cs336/assignment1-basics) · [Assignment 5 题目](https://github.com/stanford-cs336/assignment5-alignment) · [Assignment 1 上游许可证（MIT）](licenses/Stanford-A1.txt)
