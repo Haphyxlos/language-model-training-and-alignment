@@ -1,0 +1,15 @@
+{
+  "num_train_examples": 49078,
+  "num_validation_examples": 200,
+  "beta": 0.1,
+  "learning_rate": 1e-06,
+  "gradient_accumulation_steps": 64,
+  "train_batch_size": 1,
+  "eval_batch_size": 2,
+  "effective_batch_size": 64,
+  "num_epochs": 1,
+  "max_seq_length": 1024,
+  "requested_attn_implementation": "sdpa",
+  "attn_implementation": "flash_attention_2",
+  "optimizer": "RMSprop"
+}

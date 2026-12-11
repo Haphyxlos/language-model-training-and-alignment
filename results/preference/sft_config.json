@@ -1,0 +1,13 @@
+{
+  "seq_length": 512,
+  "train_batch_size": 2,
+  "eval_batch_size": 4,
+  "gradient_accumulation_steps": 16,
+  "effective_batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.1,
+  "num_epochs": 1,
+  "max_train_steps": null,
+  "warmup_steps": 201,
+  "total_updates": 6727
+}

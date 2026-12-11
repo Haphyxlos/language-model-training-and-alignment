@@ -1,0 +1,17 @@
+run,kind,lr,final_val_loss,status
+lr_1em04,lr_sweep,0.0001,2.955402374267578,ok
+lr_3em04,lr_sweep,0.0003,2.4576690793037415,ok
+lr_6em04,lr_sweep,0.0006,2.173257887363434,ok
+lr_1em03,lr_sweep,0.001,2.0301372408866882,ok
+lr_3em03,lr_sweep,0.003,1.8956275880336761,ok
+lr_1em02,lr_sweep,0.01,2.2322731018066406,ok
+batch_128,training,,1.985764980316162,ok
+batch_16,training,,2.757291257381439,ok
+batch_32,training,,2.3622876405715942,ok
+batch_64,training,,2.1291428208351135,ok
+no_rmsnorm,training,,inf,ok
+no_rmsnorm_low_lr,training,,2.442837953567505,ok
+nope,training,,2.034363627433777,ok
+post_norm,training,,1.894547462463379,ok
+silu_ffn,training,,1.8981462717056274,ok
+tinystories_baseline,training,,1.6530801802873611,ok

@@ -1,0 +1,12 @@
+The lamp in the window was blue. At dusk the keeper lit the lamp.
+The boat on the river was red. At dawn the keeper untied the boat.
+The bell in the tower was gold. At noon the keeper rang the bell.
+The kite in the garden was green. At dawn the keeper flew the kite.
+The bell in the tower was gold. Its sound crossed the river.
+The lamp in the window was blue. Its light crossed the garden.
+The boat on the river was red. Its sail caught the wind.
+The kite in the garden was green. Its tail caught the wind.
+At dusk the keeper lit the lamp. The lamp in the window was blue.
+At dawn the keeper untied the boat. The boat on the river was red.
+At noon the keeper rang the bell. The bell in the tower was gold.
+At dawn the keeper flew the kite. The kite in the garden was green.
